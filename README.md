@@ -70,7 +70,7 @@ Custom multi-layer KiCad PCBs, fully SMD-assembled. Multiple I2C buses with LTC4
 - **Control Board** — STM32F401, BNO055 IMU, PCA9685 servo driver
 - **Power Board** — Battery distribution, INA3221 voltage monitoring (3 rails), high-current servo lines, battery alarm
 
-The 20-pin link between the boards is `J1` on the [control board](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FAshishA26%2FOrion-Quadruped%2Fblob%2Fmaster%2Fpcb%2FOrion-Control-Board%2FOrion-Control-Board.kicad_pcb&view=pcb) and `J4` on the [power board](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FAshishA26%2FOrion-Quadruped%2Fblob%2Fmaster%2Fpcb%2FOrion-Power-Board%2FOrion-Power-Board.kicad_pcb&view=pcb). Pins 1–12 carry `PWM0` through `PWM11` in the same order on both boards.
+ECAD Forge · [Control board schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FAshishA26%2FOrion-Quadruped%2Fblob%2Fmaster%2Fpcb%2FOrion-Control-Board%2FOrion-Control-Board.kicad_sch&view=schematic) · [Control PCB](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FAshishA26%2FOrion-Quadruped%2Fblob%2Fmaster%2Fpcb%2FOrion-Control-Board%2FOrion-Control-Board.kicad_pcb&view=pcb) · [Power board schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FAshishA26%2FOrion-Quadruped%2Fblob%2Fmaster%2Fpcb%2FOrion-Power-Board%2FOrion-Power-Board.kicad_sch&view=schematic) · [Power PCB](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FAshishA26%2FOrion-Quadruped%2Fblob%2Fmaster%2Fpcb%2FOrion-Power-Board%2FOrion-Power-Board.kicad_pcb&view=pcb)
 
 ### Electrical Gallery
 | Control Board | Power Board |
